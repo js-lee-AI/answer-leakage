@@ -249,8 +249,8 @@ This covers the main experiment. The controls, the code-domain arm and the cross
 @article{lee2026answerleakage,
   title   = {Answer-Conditioned Chains of Thought Degrade Verifiable-Reasoning
              Distillation in Large Language Models},
-  author  = {Lee, Jungseob and Lee, Seungyoon and Son, Suhyune and
-             Lee, Dongyub Jude and Han, Sungbin and Eo, Sugyeong and Lim, Heuiseok},
+  author  = {Lee, Jungseob and Lee, Seungyoon and Lee, Dongyub Jude and
+             Son, Suhyune and Han, Sungbin and Eo, Sugyeong and Lim, Heuiseok},
   journal = {arXiv preprint arXiv:2607.14552},
   eprint  = {2607.14552},
   archivePrefix = {arXiv},
