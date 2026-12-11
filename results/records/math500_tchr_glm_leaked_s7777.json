@@ -1,0 +1,26 @@
+{
+ "experiment": "tchr_glm_leaked_s7777",
+ "base_model": "Qwen/Qwen3-8B",
+ "enable_thinking": true,
+ "benchmark": "MATH-500",
+ "accuracy": 88.6,
+ "correct": 443,
+ "total": 500,
+ "avg_thinking_len": 6414.218,
+ "subject_accuracy": {
+  "Precalculus": 82.14285714285714,
+  "Intermediate Algebra": 78.35051546391753,
+  "Algebra": 98.38709677419355,
+  "Number Theory": 95.16129032258065,
+  "Prealgebra": 90.2439024390244,
+  "Geometry": 80.48780487804879,
+  "Counting & Probability": 86.8421052631579
+ },
+ "level_accuracy": {
+  "2": 93.33333333333333,
+  "5": 79.1044776119403,
+  "3": 95.23809523809523,
+  "4": 86.71875,
+  "1": 97.67441860465115
+ }
+}

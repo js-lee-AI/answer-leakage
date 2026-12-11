@@ -1,0 +1,26 @@
+{
+ "experiment": "wildlate_s42",
+ "base_model": "Qwen/Qwen3-8B",
+ "enable_thinking": true,
+ "benchmark": "MATH-500",
+ "accuracy": 94.39999999999999,
+ "correct": 472,
+ "total": 500,
+ "avg_thinking_len": 10127.98,
+ "subject_accuracy": {
+  "Precalculus": 94.64285714285714,
+  "Intermediate Algebra": 87.62886597938144,
+  "Algebra": 100.0,
+  "Number Theory": 98.38709677419355,
+  "Prealgebra": 93.90243902439023,
+  "Geometry": 90.2439024390244,
+  "Counting & Probability": 92.10526315789474
+ },
+ "level_accuracy": {
+  "2": 98.88888888888889,
+  "5": 89.55223880597015,
+  "3": 99.04761904761905,
+  "4": 92.1875,
+  "1": 95.34883720930233
+ }
+}

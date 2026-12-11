@@ -1,0 +1,26 @@
+{
+ "experiment": "glm_base",
+ "base_model": "zai-org/GLM-Z1-9B-0414",
+ "enable_thinking": true,
+ "benchmark": "MATH-500",
+ "accuracy": 94.39999999999999,
+ "correct": 472,
+ "total": 500,
+ "avg_thinking_len": 8518.436,
+ "subject_accuracy": {
+  "Precalculus": 94.64285714285714,
+  "Intermediate Algebra": 91.75257731958763,
+  "Algebra": 99.19354838709677,
+  "Number Theory": 96.7741935483871,
+  "Prealgebra": 92.6829268292683,
+  "Geometry": 85.36585365853658,
+  "Counting & Probability": 94.73684210526315
+ },
+ "level_accuracy": {
+  "2": 95.55555555555556,
+  "5": 89.55223880597015,
+  "3": 96.19047619047619,
+  "4": 97.65625,
+  "1": 93.02325581395348
+ }
+}

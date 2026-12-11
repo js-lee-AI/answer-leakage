@@ -8,8 +8,9 @@ list holding the question and the chain:
                   {"role": "assistant", "content": "<think>...</think>...\\boxed{42}"}]}
 
 Any corpus in that shape can be scored, whether or not it came from this
-pipeline.
+pipeline. Files ending in .gz are read transparently.
 """
+import gzip
 import json
 from glob import glob
 from pathlib import Path
@@ -24,7 +25,8 @@ __all__ = ["read_jsonl", "write_jsonl", "chains_of", "load_arm",
 
 def read_jsonl(path) -> List[dict]:
     rows = []
-    with open(path) as f:
+    opener = gzip.open if str(path).endswith(".gz") else open
+    with opener(path, "rt", encoding="utf-8") as f:
         for line in f:
             if line.strip():
                 rows.append(json.loads(line))

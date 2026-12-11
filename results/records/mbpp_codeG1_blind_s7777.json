@@ -1,0 +1,9 @@
+{
+ "experiment": "codeG1_blind_s7777",
+ "benchmark": "mbpp_plus",
+ "enable_thinking": true,
+ "humaneval_pass1": 75.4,
+ "humaneval_plus_pass1": 66.10000000000001,
+ "total_problems": 378,
+ "avg_thinking_len": 5500.320132013201
+}

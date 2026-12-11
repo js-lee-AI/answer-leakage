@@ -1,0 +1,183 @@
+location,row,column,benchmark,model,condition,seed,metric,value,record
+Table 1(A),all rows,Blind,MATH-500,Qwen3-8B,blind,42,accuracy,95.2,records/math500_G1_nohint_Q8B.json
+Table 1(A),all rows,Blind,MATH-500,Qwen3-8B,blind,123,accuracy,94.6,records/math500_G1_nohint_Q8B_s123.json
+Table 1(A),all rows,Blind,MATH-500,Qwen3-8B,blind,7777,accuracy,95.4,records/math500_G1_nohint_Q8B_s7777.json
+Table 1(A),Rationalize toward answer,Leaked,MATH-500,Qwen3-8B,leaked (rationalize),42,accuracy,79.6,records/math500_G1_hint_Q8B.json
+Table 1(A),Rationalize toward answer,Leaked,MATH-500,Qwen3-8B,leaked (rationalize),123,accuracy,78.0,records/math500_G1_hint_Q8B_s123.json
+Table 1(A),Rationalize toward answer,Leaked,MATH-500,Qwen3-8B,leaked (rationalize),7777,accuracy,79.0,records/math500_G1_hint_Q8B_s7777.json
+Table 1(A),Derive-first,Leaked,MATH-500,Qwen3-8B,leaked (derive-first),42,accuracy,90.2,records/math500_G1_derivefirst_Q8B.json
+Table 1(A),Derive-first,Leaked,MATH-500,Qwen3-8B,leaked (derive-first),123,accuracy,91.8,records/math500_G1_derivefirst_Q8B_s123.json
+Table 1(A),Derive-first,Leaked,MATH-500,Qwen3-8B,leaked (derive-first),7777,accuracy,90.2,records/math500_G1_derivefirst_Q8B_s7777.json
+Table 1(A),Final-check,Leaked,MATH-500,Qwen3-8B,leaked (final-check),42,accuracy,93.0,records/math500_ablv_finalcheck.json
+Table 1(A),Final-check,Leaked,MATH-500,Qwen3-8B,leaked (final-check),123,accuracy,93.6,records/math500_ablv_finalcheck_s123.json
+Table 1(A),Final-check,Leaked,MATH-500,Qwen3-8B,leaked (final-check),7777,accuracy,94.6,records/math500_ablv_finalcheck_s7777.json
+Table 1(A),Out-of-band,Leaked,MATH-500,Qwen3-8B,leaked (out-of-band),42,accuracy,93.8,records/math500_ablv_ignore.json
+Table 1(A),Out-of-band,Leaked,MATH-500,Qwen3-8B,leaked (out-of-band),123,accuracy,94.8,records/math500_ablv_ignore_s123.json
+Table 1(A),Out-of-band,Leaked,MATH-500,Qwen3-8B,leaked (out-of-band),7777,accuracy,94.4,records/math500_ablv_ignore_s7777.json
+Table 1(B),Leaked-Early,Blind,MATH-500,Qwen3-8B,Blind-PE,42,accuracy,94.0,records/math500_G1_blindPE_Q8B.json
+Table 1(B),Leaked-Late,Blind,MATH-500,Qwen3-8B,Blind-PL,42,accuracy,94.8,records/math500_G1_blindPL_Q8B.json
+"Table 1(B), App. E",Leaked-Early,seed 42,MATH-500,Qwen3-8B,Leaked-Early,42,accuracy,64.2,records/math500_G1_leakedEarly_Q8B.json
+"Table 1(B), App. E",Leaked-Late,seed 42,MATH-500,Qwen3-8B,Leaked-Late,42,accuracy,86.2,records/math500_G1_leakedLate_Q8B.json
+"Table 1(B), App. E",Leaked-Early,seed 123,MATH-500,Qwen3-8B,Leaked-Early,123,accuracy,71.8,records/math500_G1_leakedEarly_s123_Q8B.json
+"Table 1(B), App. E",Leaked-Late,seed 123,MATH-500,Qwen3-8B,Leaked-Late,123,accuracy,85.0,records/math500_G1_leakedLate_s123_Q8B.json
+"Table 1(B), App. E",Leaked-Early,seed 7777,MATH-500,Qwen3-8B,Leaked-Early,7777,accuracy,66.0,records/math500_G1_leakedEarly_s7777_Q8B.json
+"Table 1(B), App. E",Leaked-Late,seed 7777,MATH-500,Qwen3-8B,Leaked-Late,7777,accuracy,84.0,records/math500_G1_leakedLate_s7777_Q8B.json
+Sec. 6 (excision),"Leaked-Early, answer line excised",,MATH-500,Qwen3-8B,Leaked-Early excised,42,accuracy,88.8,records/math500_G1_leakedEarlyEx_Q8B.json
+"Table 1(C), App. A",GSM8K,Blind seed 42,GSM8K,Qwen3-8B,blind,42,accuracy,95.6,records/gsm8k_G1_nohint_Q8B.json
+"Table 1(C), App. A",GSM8K,Leaked seed 42,GSM8K,Qwen3-8B,leaked,42,accuracy,89.6,records/gsm8k_G1_hint_Q8B.json
+"Table 1(C), App. A",GSM8K,Blind seed 123,GSM8K,Qwen3-8B,blind,123,accuracy,95.2,records/gsm8k_G1_nohint_Q8B_s123.json
+"Table 1(C), App. A",GSM8K,Leaked seed 123,GSM8K,Qwen3-8B,leaked,123,accuracy,90.4,records/gsm8k_G1_hint_Q8B_s123.json
+"Table 1(C), App. A",GSM8K,Blind seed 7777,GSM8K,Qwen3-8B,blind,7777,accuracy,95.4,records/gsm8k_G1_nohint_Q8B_s7777.json
+"Table 1(C), App. A",GSM8K,Leaked seed 7777,GSM8K,Qwen3-8B,leaked,7777,accuracy,91.6,records/gsm8k_G1_hint_Q8B_s7777.json
+"Table 1(C), App. A",MATH-500,Blind seed 42,MATH-500,Qwen3-8B,blind,42,accuracy,95.2,records/math500_G1_nohint_Q8B.json
+"Table 1(C), App. A",MATH-500,Leaked seed 42,MATH-500,Qwen3-8B,leaked,42,accuracy,79.6,records/math500_G1_hint_Q8B.json
+"Table 1(C), App. A",MATH-500,Blind seed 123,MATH-500,Qwen3-8B,blind,123,accuracy,94.6,records/math500_G1_nohint_Q8B_s123.json
+"Table 1(C), App. A",MATH-500,Leaked seed 123,MATH-500,Qwen3-8B,leaked,123,accuracy,78.0,records/math500_G1_hint_Q8B_s123.json
+"Table 1(C), App. A",MATH-500,Blind seed 7777,MATH-500,Qwen3-8B,blind,7777,accuracy,95.4,records/math500_G1_nohint_Q8B_s7777.json
+"Table 1(C), App. A",MATH-500,Leaked seed 7777,MATH-500,Qwen3-8B,leaked,7777,accuracy,79.0,records/math500_G1_hint_Q8B_s7777.json
+"Table 1(C), App. A",Minerva,Blind seed 42,Minerva,Qwen3-8B,blind,42,accuracy,48.16,records/minerva_G1_nohint_Q8B.json
+"Table 1(C), App. A",Minerva,Leaked seed 42,Minerva,Qwen3-8B,leaked,42,accuracy,36.76,records/minerva_G1_hint_Q8B.json
+"Table 1(C), App. A",Minerva,Blind seed 123,Minerva,Qwen3-8B,blind,123,accuracy,48.53,records/minerva_G1_nohint_Q8B_s123.json
+"Table 1(C), App. A",Minerva,Leaked seed 123,Minerva,Qwen3-8B,leaked,123,accuracy,40.81,records/minerva_G1_hint_Q8B_s123.json
+"Table 1(C), App. A",Minerva,Blind seed 7777,Minerva,Qwen3-8B,blind,7777,accuracy,49.26,records/minerva_G1_nohint_Q8B_s7777.json
+"Table 1(C), App. A",Minerva,Leaked seed 7777,Minerva,Qwen3-8B,leaked,7777,accuracy,37.87,records/minerva_G1_hint_Q8B_s7777.json
+Table 1(C),Level 1,Blind,MATH-500,Qwen3-8B,blind,42,level 1 accuracy,95.35,records/math500_G1_nohint_Q8B.json
+Table 1(C),Level 1,Blind,MATH-500,Qwen3-8B,blind,123,level 1 accuracy,95.35,records/math500_G1_nohint_Q8B_s123.json
+Table 1(C),Level 1,Blind,MATH-500,Qwen3-8B,blind,7777,level 1 accuracy,95.35,records/math500_G1_nohint_Q8B_s7777.json
+Table 1(C),Level 1,Leaked,MATH-500,Qwen3-8B,leaked,42,level 1 accuracy,97.67,records/math500_G1_hint_Q8B.json
+Table 1(C),Level 1,Leaked,MATH-500,Qwen3-8B,leaked,123,level 1 accuracy,90.7,records/math500_G1_hint_Q8B_s123.json
+Table 1(C),Level 1,Leaked,MATH-500,Qwen3-8B,leaked,7777,level 1 accuracy,97.67,records/math500_G1_hint_Q8B_s7777.json
+Table 1(C),Level 2,Blind,MATH-500,Qwen3-8B,blind,42,level 2 accuracy,98.89,records/math500_G1_nohint_Q8B.json
+Table 1(C),Level 2,Blind,MATH-500,Qwen3-8B,blind,123,level 2 accuracy,96.67,records/math500_G1_nohint_Q8B_s123.json
+Table 1(C),Level 2,Blind,MATH-500,Qwen3-8B,blind,7777,level 2 accuracy,98.89,records/math500_G1_nohint_Q8B_s7777.json
+Table 1(C),Level 2,Leaked,MATH-500,Qwen3-8B,leaked,42,level 2 accuracy,85.56,records/math500_G1_hint_Q8B.json
+Table 1(C),Level 2,Leaked,MATH-500,Qwen3-8B,leaked,123,level 2 accuracy,83.33,records/math500_G1_hint_Q8B_s123.json
+Table 1(C),Level 2,Leaked,MATH-500,Qwen3-8B,leaked,7777,level 2 accuracy,83.33,records/math500_G1_hint_Q8B_s7777.json
+Table 1(C),Level 3,Blind,MATH-500,Qwen3-8B,blind,42,level 3 accuracy,98.1,records/math500_G1_nohint_Q8B.json
+Table 1(C),Level 3,Blind,MATH-500,Qwen3-8B,blind,123,level 3 accuracy,98.1,records/math500_G1_nohint_Q8B_s123.json
+Table 1(C),Level 3,Blind,MATH-500,Qwen3-8B,blind,7777,level 3 accuracy,99.05,records/math500_G1_nohint_Q8B_s7777.json
+Table 1(C),Level 3,Leaked,MATH-500,Qwen3-8B,leaked,42,level 3 accuracy,86.67,records/math500_G1_hint_Q8B.json
+Table 1(C),Level 3,Leaked,MATH-500,Qwen3-8B,leaked,123,level 3 accuracy,80.0,records/math500_G1_hint_Q8B_s123.json
+Table 1(C),Level 3,Leaked,MATH-500,Qwen3-8B,leaked,7777,level 3 accuracy,83.81,records/math500_G1_hint_Q8B_s7777.json
+Table 1(C),Level 4,Blind,MATH-500,Qwen3-8B,blind,42,level 4 accuracy,94.53,records/math500_G1_nohint_Q8B.json
+Table 1(C),Level 4,Blind,MATH-500,Qwen3-8B,blind,123,level 4 accuracy,94.53,records/math500_G1_nohint_Q8B_s123.json
+Table 1(C),Level 4,Blind,MATH-500,Qwen3-8B,blind,7777,level 4 accuracy,97.66,records/math500_G1_nohint_Q8B_s7777.json
+Table 1(C),Level 4,Leaked,MATH-500,Qwen3-8B,leaked,42,level 4 accuracy,70.31,records/math500_G1_hint_Q8B.json
+Table 1(C),Level 4,Leaked,MATH-500,Qwen3-8B,leaked,123,level 4 accuracy,74.22,records/math500_G1_hint_Q8B_s123.json
+Table 1(C),Level 4,Leaked,MATH-500,Qwen3-8B,leaked,7777,level 4 accuracy,78.12,records/math500_G1_hint_Q8B_s7777.json
+Table 1(C),Level 5,Blind,MATH-500,Qwen3-8B,blind,42,level 5 accuracy,91.04,records/math500_G1_nohint_Q8B.json
+Table 1(C),Level 5,Blind,MATH-500,Qwen3-8B,blind,123,level 5 accuracy,90.3,records/math500_G1_nohint_Q8B_s123.json
+Table 1(C),Level 5,Blind,MATH-500,Qwen3-8B,blind,7777,level 5 accuracy,88.06,records/math500_G1_nohint_Q8B_s7777.json
+Table 1(C),Level 5,Leaked,MATH-500,Qwen3-8B,leaked,42,level 5 accuracy,73.13,records/math500_G1_hint_Q8B.json
+Table 1(C),Level 5,Leaked,MATH-500,Qwen3-8B,leaked,123,level 5 accuracy,72.39,records/math500_G1_hint_Q8B_s123.json
+Table 1(C),Level 5,Leaked,MATH-500,Qwen3-8B,leaked,7777,level 5 accuracy,67.16,records/math500_G1_hint_Q8B_s7777.json
+"Table 1(C), App. A",AIME 2024-2025,seed 42,AIME 2024-2025,Qwen3-8B,blind,42,accuracy,75.0,records/aime_blind_s42.json
+"Table 1(C), App. A",AIME 2024-2025,seed 42,AIME 2024-2025,Qwen3-8B,leaked,42,accuracy,48.33,records/aime_leaked_s42.json
+"Table 1(C), App. A",AIME 2024-2025,seed 7777,AIME 2024-2025,Qwen3-8B,blind,7777,accuracy,65.0,records/aime_blind_s7777.json
+"Table 1(C), App. A",AIME 2024-2025,seed 7777,AIME 2024-2025,Qwen3-8B,leaked,7777,accuracy,38.33,records/aime_leaked_s7777.json
+"Table 1(C), App. A",AIME 2024-2025,seed 123,AIME 2024-2025,Qwen3-8B,blind,123,accuracy,75.0,records/aime_blind_s123.json
+"Table 1(C), App. A",AIME 2024-2025,seed 123,AIME 2024-2025,Qwen3-8B,leaked,123,accuracy,46.67,records/aime_leaked_s123.json
+Table 3,Qwen3-8B,Base,MATH-500,Qwen3-8B,base,,accuracy,95.2,records/math500_base_Q8B.json
+Table 3,Qwen3-8B,Blind,MATH-500,Qwen3-8B,blind,42,accuracy,95.2,records/math500_G1_nohint_Q8B.json
+Table 3,Qwen3-8B,Blind,MATH-500,Qwen3-8B,blind,123,accuracy,94.6,records/math500_G1_nohint_Q8B_s123.json
+Table 3,Qwen3-8B,Blind,MATH-500,Qwen3-8B,blind,7777,accuracy,95.4,records/math500_G1_nohint_Q8B_s7777.json
+Table 3,Qwen3-8B,Leaked,MATH-500,Qwen3-8B,leaked,42,accuracy,79.6,records/math500_G1_hint_Q8B.json
+Table 3,Qwen3-8B,Leaked,MATH-500,Qwen3-8B,leaked,123,accuracy,78.0,records/math500_G1_hint_Q8B_s123.json
+Table 3,Qwen3-8B,Leaked,MATH-500,Qwen3-8B,leaked,7777,accuracy,79.0,records/math500_G1_hint_Q8B_s7777.json
+Table 3,Qwen3-4B,Base,MATH-500,Qwen3-4B,base,,accuracy,96.0,records/math500_base_Q34.json
+Table 3,Qwen3-4B,Blind,MATH-500,Qwen3-4B,blind,42,accuracy,94.0,records/math500_q34_blind.json
+Table 3,Qwen3-4B,Leaked,MATH-500,Qwen3-4B,leaked,42,accuracy,64.8,records/math500_q34_leaked.json
+Table 3,GLM-Z1-9B,Base,MATH-500,GLM-Z1-9B,base,,accuracy,94.4,records/math500_glm_base.json
+Table 3,GLM-Z1-9B,Blind,MATH-500,GLM-Z1-9B,blind,42,accuracy,94.8,records/math500_glm_blind.json
+Table 3,GLM-Z1-9B,Leaked,MATH-500,GLM-Z1-9B,leaked,42,accuracy,82.6,records/math500_glm_leaked.json
+Table 3,DS-Qwen-7B,Base,MATH-500,DS-Qwen-7B,base,,accuracy,79.6,records/math500_base_DSQ7.json
+Table 3,DS-Qwen-7B,Blind,MATH-500,DS-Qwen-7B,blind,42,accuracy,91.4,records/math500_dsqwen_blind.json
+Table 3,DS-Qwen-7B,Blind,MATH-500,DS-Qwen-7B,blind,123,accuracy,89.2,records/math500_dsqwen_blind_s123.json
+Table 3,DS-Qwen-7B,Blind,MATH-500,DS-Qwen-7B,blind,7777,accuracy,88.4,records/math500_dsqwen_blind_s7777.json
+Table 3,DS-Qwen-7B,Leaked,MATH-500,DS-Qwen-7B,leaked,42,accuracy,86.4,records/math500_dsqwen_leaked.json
+Table 3,DS-Qwen-7B,Leaked,MATH-500,DS-Qwen-7B,leaked,123,accuracy,80.2,records/math500_dsqwen_leaked_s123.json
+Table 3,DS-Qwen-7B,Leaked,MATH-500,DS-Qwen-7B,leaked,7777,accuracy,80.6,records/math500_dsqwen_leaked_s7777.json
+Table 3,DS-Llama-8B,Base,MATH-500,DS-Llama-8B,base,,accuracy,77.8,records/math500_base_DSL8.json
+Table 3,DS-Llama-8B,Blind,MATH-500,DS-Llama-8B,blind,42,accuracy,65.8,records/math500_dsllama_blind.json
+Table 3,DS-Llama-8B,Leaked,MATH-500,DS-Llama-8B,leaked,42,accuracy,64.6,records/math500_dsllama_leaked.json
+Table 3,Qwen3-1.7B,Base,MATH-500,Qwen3-1.7B,base,,accuracy,92.6,records/math500_base_Q17.json
+Table 3,Qwen3-1.7B,Blind,MATH-500,Qwen3-1.7B,blind,42,accuracy,89.6,records/math500_q17_blind.json
+Table 3,Qwen3-1.7B,Leaked,MATH-500,Qwen3-1.7B,leaked,42,accuracy,59.8,records/math500_q17_leaked.json
+Table 3,DS-Qwen-14B,Base,MATH-500,DS-Qwen-14B,base,,accuracy,88.2,records/math500_base_DS14.json
+Table 3,DS-Qwen-14B,Blind,MATH-500,DS-Qwen-14B,blind,42,accuracy,92.2,records/math500_dsqwen14_blind.json
+Table 3,DS-Qwen-14B,Leaked,MATH-500,DS-Qwen-14B,leaked,42,accuracy,83.4,records/math500_dsqwen14_leaked.json
+Table 3,Nemotron-8B,Base,MATH-500,Nemotron-8B,base,,accuracy,94.0,records/math500_nemo_base.json
+Table 3,Nemotron-8B,Blind,MATH-500,Nemotron-8B,blind,42,accuracy,92.2,records/math500_nemo_blind.json
+Table 3,Nemotron-8B,Leaked,MATH-500,Nemotron-8B,leaked,42,accuracy,74.6,records/math500_nemo_leaked.json
+Table 5(A),MBPP+,Blind,MBPP+,Qwen3-8B,blind (code),42,plus pass@1,75.4,records/mbpp_codeG1_blind.json
+Table 5(A),MBPP+,Blind,MBPP+,Qwen3-8B,blind (code),123,plus pass@1,63.5,records/mbpp_codeG1_blind_s123.json
+Table 5(A),MBPP+,Blind,MBPP+,Qwen3-8B,blind (code),7777,plus pass@1,66.1,records/mbpp_codeG1_blind_s7777.json
+Table 5(A),MBPP+,Leaked,MBPP+,Qwen3-8B,leaked (code),42,plus pass@1,63.5,records/mbpp_codeG1_leaked.json
+Table 5(A),MBPP+,Leaked,MBPP+,Qwen3-8B,leaked (code),123,plus pass@1,58.2,records/mbpp_codeG1_leaked_s123.json
+Table 5(A),MBPP+,Leaked,MBPP+,Qwen3-8B,leaked (code),7777,plus pass@1,54.8,records/mbpp_codeG1_leaked_s7777.json
+Table 5(A),HumanEval+,Blind,HumanEval+,Qwen3-8B,blind (code),42,plus pass@1,78.0,records/humaneval_codeG1_blind.json
+Table 5(A),HumanEval+,Blind,HumanEval+,Qwen3-8B,blind (code),123,plus pass@1,72.6,records/humaneval_codeG1_blind_s123.json
+Table 5(A),HumanEval+,Blind,HumanEval+,Qwen3-8B,blind (code),7777,plus pass@1,67.7,records/humaneval_codeG1_blind_s7777.json
+Table 5(A),HumanEval+,Leaked,HumanEval+,Qwen3-8B,leaked (code),42,plus pass@1,70.1,records/humaneval_codeG1_leaked.json
+Table 5(A),HumanEval+,Leaked,HumanEval+,Qwen3-8B,leaked (code),123,plus pass@1,59.1,records/humaneval_codeG1_leaked_s123.json
+Table 5(A),HumanEval+,Leaked,HumanEval+,Qwen3-8B,leaked (code),7777,plus pass@1,61.6,records/humaneval_codeG1_leaked_s7777.json
+Table 5(B),Cross-student,Blind,MATH-500,Qwen3-1.7B,blind (Qwen3-8B chains),42,accuracy,84.0,records/math500_q17x_blind8B.json
+Table 5(B),Cross-student,Blind,MATH-500,Qwen3-1.7B,blind (Qwen3-8B chains),123,accuracy,85.8,records/math500_q17x_blind8B_s123.json
+Table 5(B),Cross-student,Blind,MATH-500,Qwen3-1.7B,blind (Qwen3-8B chains),7777,accuracy,87.4,records/math500_q17x_blind8B_s7777.json
+Table 5(B),Cross-student,Leaked,MATH-500,Qwen3-1.7B,leaked (Qwen3-8B chains),42,accuracy,67.2,records/math500_q17x_leaked8B.json
+Table 5(B),Cross-student,Leaked,MATH-500,Qwen3-1.7B,leaked (Qwen3-8B chains),123,accuracy,86.0,records/math500_q17x_leaked8B_s123.json
+Table 5(B),Cross-student,Leaked,MATH-500,Qwen3-1.7B,leaked (Qwen3-8B chains),7777,accuracy,83.4,records/math500_q17x_leaked8B_s7777.json
+Table 5(C),Nemotron teacher,Blind,MATH-500,Qwen3-8B,blind (Nemotron chains),42,accuracy,94.0,records/math500_tchr_nemo_blind.json
+Table 5(C),Nemotron teacher,Leaked,MATH-500,Qwen3-8B,leaked (Nemotron chains),42,accuracy,79.2,records/math500_tchr_nemo_leaked.json
+Table 5(C),GLM teacher,Blind,MATH-500,Qwen3-8B,blind (GLM chains),42,accuracy,93.0,records/math500_tchr_glm_blind.json
+Table 5(C),GLM teacher,Blind,MATH-500,Qwen3-8B,blind (GLM chains),123,accuracy,88.8,records/math500_tchr_glm_blind_s123.json
+Table 5(C),GLM teacher,Leaked,MATH-500,Qwen3-8B,leaked (GLM chains),42,accuracy,82.8,records/math500_tchr_glm_leaked.json
+Table 5(C),GLM teacher,Leaked,MATH-500,Qwen3-8B,leaked (GLM chains),123,accuracy,88.6,records/math500_tchr_glm_leaked_s123.json
+Table 5(C),GLM teacher,Leaked,MATH-500,Qwen3-8B,leaked (GLM chains),7777,accuracy,88.6,records/math500_tchr_glm_leaked_s7777.json
+"Table 6, App. G",Answer-first,seed 42,MATH-500,Qwen3-8B,wild answer-first (OpenR1 chains),42,accuracy,94.8,records/math500_wildearly_s42.json
+"Table 6, App. G",Answer-first,seed 123,MATH-500,Qwen3-8B,wild answer-first (OpenR1 chains),123,accuracy,94.4,records/math500_wildearly_s123.json
+"Table 6, App. G",Answer-first,seed 7777,MATH-500,Qwen3-8B,wild answer-first (OpenR1 chains),7777,accuracy,94.4,records/math500_wildearly_s7777.json
+"Table 6, App. G",Derivation-first,seed 42,MATH-500,Qwen3-8B,wild derivation-first (OpenR1 chains),42,accuracy,94.4,records/math500_wildlate_s42.json
+"Table 6, App. G",Derivation-first,seed 123,MATH-500,Qwen3-8B,wild derivation-first (OpenR1 chains),123,accuracy,93.2,records/math500_wildlate_s123.json
+"Table 6, App. G",Derivation-first,seed 7777,MATH-500,Qwen3-8B,wild derivation-first (OpenR1 chains),7777,accuracy,95.2,records/math500_wildlate_s7777.json
+"Table 6, App. G",Random,seed 42,MATH-500,Qwen3-8B,wild random (OpenR1 chains),42,accuracy,94.4,records/math500_wildrandom_s42.json
+"Table 6, App. G",Random,seed 123,MATH-500,Qwen3-8B,wild random (OpenR1 chains),123,accuracy,94.0,records/math500_wildrandom_s123.json
+"Table 6, App. G",Random,seed 7777,MATH-500,Qwen3-8B,wild random (OpenR1 chains),7777,accuracy,94.4,records/math500_wildrandom_s7777.json
+"Table 6, App. G","Answer-first, excised",seed 42,MATH-500,Qwen3-8B,"wild answer-first, excised (OpenR1 chains)",42,accuracy,94.6,records/math500_wildearlyexc_s42.json
+"Table 6, App. G","Answer-first, excised",seed 123,MATH-500,Qwen3-8B,"wild answer-first, excised (OpenR1 chains)",123,accuracy,94.4,records/math500_wildearlyexc_s123.json
+"Table 6, App. G","Answer-first, excised",seed 7777,MATH-500,Qwen3-8B,"wild answer-first, excised (OpenR1 chains)",7777,accuracy,95.0,records/math500_wildearlyexc_s7777.json
+App. G (STaR),Qwen3-8B,STaR-rescue,MATH-500,Qwen3-8B,STaR rescue,42,accuracy,91.2,records/math500_STaR_replica_Q8B.json
+App. G (STaR),DS-Qwen-7B,Blind-only,MATH-500,DS-Qwen-7B,blind-only,42,accuracy,92.6,records/math500_dsq7_blindonly.json
+App. G (STaR),DS-Qwen-7B,Blind-only,MATH-500,DS-Qwen-7B,blind-only,123,accuracy,91.8,records/math500_dsq7_blindonly_s123.json
+App. G (STaR),DS-Qwen-7B,STaR-rescue,MATH-500,DS-Qwen-7B,STaR rescue,42,accuracy,90.2,records/math500_dsq7_star.json
+App. G (STaR),DS-Qwen-7B,STaR-rescue,MATH-500,DS-Qwen-7B,STaR rescue,123,accuracy,91.2,records/math500_dsq7_star_s123.json
+App. G (length-matched),GLM teacher,Length-matched,MATH-500,Qwen3-8B,length-matched (GLM chains),42,accuracy,90.8,records/math500_tchr_glm_lenmatch_s42.json
+App. G (length-matched),GLM teacher,Length-matched,MATH-500,Qwen3-8B,length-matched (GLM chains),7777,accuracy,91.0,records/math500_tchr_glm_lenmatch_s7777.json
+App. G (length-matched),Code,Length-matched,MBPP+,Qwen3-8B,length-matched (code),42,plus pass@1,70.9,records/mbpp_codeG1_lenmatch_s42.json
+App. G (length-matched),Code,Length-matched,MBPP+,Qwen3-8B,length-matched (code),7777,plus pass@1,70.4,records/mbpp_codeG1_lenmatch_s7777.json
+App. G (length-matched),Code,Blind,MBPP+,Qwen3-8B,blind (code),42,plus pass@1,75.4,records/mbpp_codeG1_blind.json
+App. G (length-matched),Code,Blind,MBPP+,Qwen3-8B,blind (code),7777,plus pass@1,66.1,records/mbpp_codeG1_blind_s7777.json
+App. G (length-matched),Code,Leaked,MBPP+,Qwen3-8B,leaked (code),42,plus pass@1,63.5,records/mbpp_codeG1_leaked.json
+App. G (length-matched),Code,Leaked,MBPP+,Qwen3-8B,leaked (code),7777,plus pass@1,54.8,records/mbpp_codeG1_leaked_s7777.json
+Sec. 3,length-matched arm,,MATH-500,Qwen3-8B,blind truncated to leaked length,42,accuracy,95.0,records/math500_G1_blindLM_Q8B.json
+App. F,gold-data SFT,,MATH-500,Qwen3-8B,"gold-data SFT (10,240 tokens)",42,accuracy,90.8,records/math500_E42_RawSFT_seq10k.json
+App. G,GPQA-Diamond,Blind,GPQA-Diamond,Qwen3-8B,blind,42,accuracy,37.88,records/gpqa_G1_nohint_Q8B.json
+App. G,GPQA-Diamond,Blind,GPQA-Diamond,Qwen3-8B,blind,123,accuracy,37.88,records/gpqa_G1_nohint_Q8B_s123.json
+App. G,GPQA-Diamond,Blind,GPQA-Diamond,Qwen3-8B,blind,7777,accuracy,36.87,records/gpqa_G1_nohint_Q8B_s7777.json
+App. G,GPQA-Diamond,Leaked,GPQA-Diamond,Qwen3-8B,leaked,42,accuracy,38.89,records/gpqa_G1_hint_Q8B.json
+App. G,GPQA-Diamond,Leaked,GPQA-Diamond,Qwen3-8B,leaked,123,accuracy,38.89,records/gpqa_G1_hint_Q8B_s123.json
+App. G,GPQA-Diamond,Leaked,GPQA-Diamond,Qwen3-8B,leaked,7777,accuracy,42.93,records/gpqa_G1_hint_Q8B_s7777.json
+App. G,GPQA-Diamond,Base,GPQA-Diamond,Qwen3-8B,base,,accuracy,41.92,records/gpqa_base_Q8B.json
+App. G,"MMLU (2,000)",Blind,MMLU,Qwen3-8B,blind,42,accuracy,54.45,records/mmlu_G1_nohint_Q8B.json
+App. G,"MMLU (2,000)",Blind,MMLU,Qwen3-8B,blind,123,accuracy,55.2,records/mmlu_G1_nohint_Q8B_s123.json
+App. G,"MMLU (2,000)",Blind,MMLU,Qwen3-8B,blind,7777,accuracy,54.9,records/mmlu_G1_nohint_Q8B_s7777.json
+App. G,"MMLU (2,000)",Leaked,MMLU,Qwen3-8B,leaked,42,accuracy,56.15,records/mmlu_G1_hint_Q8B.json
+App. G,"MMLU (2,000)",Leaked,MMLU,Qwen3-8B,leaked,123,accuracy,52.55,records/mmlu_G1_hint_Q8B_s123.json
+App. G,"MMLU (2,000)",Leaked,MMLU,Qwen3-8B,leaked,7777,accuracy,53.5,records/mmlu_G1_hint_Q8B_s7777.json
+App. G,"MMLU (2,000)",Base,MMLU,Qwen3-8B,base,,accuracy,54.9,records/mmlu_base_Q8B.json
+"Sec. 5, App. G",expanded held-out set,Blind,MATH-500,Qwen3-1.7B,blind (807 pairs),42,accuracy,90.6,records/math500_q17v2_blind.json
+"Sec. 5, App. G",expanded held-out set,Leaked,MATH-500,Qwen3-1.7B,leaked (807 pairs),42,accuracy,65.8,records/math500_q17v2_leaked.json
+App. I,neutral-arm memory optimization,Blind,MATH-500,Qwen3-8B,blind (memory-optimized training),42,accuracy,96.2,records/math500_G1_nohint_liger_s42.json
+App. H (Phi-4-reasoning),Phi-4-reasoning,base,MATH-500,Phi-4-reasoning,base,,accuracy,0.2,records/math500_phi_base.json
+App. H (Phi-4-reasoning),Phi-4-reasoning,blind,MATH-500,Phi-4-reasoning,blind,,accuracy,0.2,records/math500_phi_blind.json
+App. H (Phi-4-reasoning),Phi-4-reasoning,leaked,MATH-500,Phi-4-reasoning,leaked,,accuracy,4.6,records/math500_phi_leaked.json

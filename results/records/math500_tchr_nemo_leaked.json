@@ -1,0 +1,26 @@
+{
+ "experiment": "tchr_nemo_leaked",
+ "base_model": "Qwen/Qwen3-8B",
+ "enable_thinking": true,
+ "benchmark": "MATH-500",
+ "accuracy": 79.2,
+ "correct": 396,
+ "total": 500,
+ "avg_thinking_len": 9475.42,
+ "subject_accuracy": {
+  "Precalculus": 76.78571428571429,
+  "Intermediate Algebra": 65.97938144329896,
+  "Algebra": 89.51612903225806,
+  "Number Theory": 85.48387096774194,
+  "Prealgebra": 84.14634146341463,
+  "Geometry": 70.73170731707317,
+  "Counting & Probability": 71.05263157894737
+ },
+ "level_accuracy": {
+  "2": 87.77777777777777,
+  "5": 61.19402985074627,
+  "3": 91.42857142857143,
+  "4": 77.34375,
+  "1": 93.02325581395348
+ }
+}

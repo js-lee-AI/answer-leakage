@@ -1,0 +1,16 @@
+{
+ "experiment": "G1_hint_Q8B",
+ "base_model": "Qwen/Qwen3-8B",
+ "enable_thinking": true,
+ "benchmark": "MATH-500",
+ "accuracy": 89.60000000000001,
+ "correct": 448,
+ "total": 500,
+ "avg_thinking_len": 7166.032,
+ "subject_accuracy": {
+  "": 89.60000000000001
+ },
+ "level_accuracy": {
+  "": 89.60000000000001
+ }
+}

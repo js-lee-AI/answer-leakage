@@ -1,0 +1,26 @@
+{
+ "experiment": "q34_blind",
+ "base_model": "Qwen/Qwen3-8B",
+ "enable_thinking": true,
+ "benchmark": "MATH-500",
+ "accuracy": 94.0,
+ "correct": 470,
+ "total": 500,
+ "avg_thinking_len": 13232.858,
+ "subject_accuracy": {
+  "Precalculus": 91.07142857142857,
+  "Intermediate Algebra": 90.72164948453609,
+  "Algebra": 99.19354838709677,
+  "Number Theory": 100.0,
+  "Prealgebra": 92.6829268292683,
+  "Geometry": 85.36585365853658,
+  "Counting & Probability": 92.10526315789474
+ },
+ "level_accuracy": {
+  "2": 98.88888888888889,
+  "5": 85.82089552238806,
+  "3": 95.23809523809523,
+  "4": 96.09375,
+  "1": 100.0
+ }
+}

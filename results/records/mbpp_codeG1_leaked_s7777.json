@@ -1,0 +1,9 @@
+{
+ "experiment": "codeG1_leaked_s7777",
+ "benchmark": "mbpp_plus",
+ "enable_thinking": true,
+ "humaneval_pass1": 64.8,
+ "humaneval_plus_pass1": 54.800000000000004,
+ "total_problems": 378,
+ "avg_thinking_len": 4249.253424657534
+}

@@ -1,0 +1,26 @@
+{
+ "experiment": "wildrandom_s42",
+ "base_model": "Qwen/Qwen3-8B",
+ "enable_thinking": true,
+ "benchmark": "MATH-500",
+ "accuracy": 94.39999999999999,
+ "correct": 472,
+ "total": 500,
+ "avg_thinking_len": 10394.004,
+ "subject_accuracy": {
+  "Precalculus": 92.85714285714286,
+  "Intermediate Algebra": 92.78350515463917,
+  "Algebra": 99.19354838709677,
+  "Number Theory": 100.0,
+  "Prealgebra": 91.46341463414635,
+  "Geometry": 82.92682926829268,
+  "Counting & Probability": 94.73684210526315
+ },
+ "level_accuracy": {
+  "2": 98.88888888888889,
+  "5": 88.05970149253731,
+  "3": 98.09523809523809,
+  "4": 94.53125,
+  "1": 95.34883720930233
+ }
+}

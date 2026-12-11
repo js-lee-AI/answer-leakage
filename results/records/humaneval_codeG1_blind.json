@@ -1,0 +1,9 @@
+{
+ "experiment": "codeG1_blind",
+ "benchmark": "humaneval_plus",
+ "enable_thinking": true,
+ "humaneval_pass1": 83.5,
+ "humaneval_plus_pass1": 78.0,
+ "total_problems": 164,
+ "avg_thinking_len": 8066.105633802817
+}

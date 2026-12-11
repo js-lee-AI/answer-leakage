@@ -1,0 +1,26 @@
+{
+ "experiment": "base_DSL8",
+ "base_model": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+ "enable_thinking": true,
+ "benchmark": "MATH-500",
+ "accuracy": 77.8,
+ "correct": 389,
+ "total": 500,
+ "avg_thinking_len": 10074.95,
+ "subject_accuracy": {
+  "Precalculus": 80.35714285714286,
+  "Intermediate Algebra": 61.855670103092784,
+  "Algebra": 86.29032258064517,
+  "Number Theory": 88.70967741935483,
+  "Prealgebra": 78.04878048780488,
+  "Geometry": 68.29268292682927,
+  "Counting & Probability": 78.94736842105263
+ },
+ "level_accuracy": {
+  "2": 87.77777777777777,
+  "5": 62.68656716417911,
+  "3": 86.66666666666667,
+  "4": 75.78125,
+  "1": 88.37209302325581
+ }
+}

@@ -138,7 +138,13 @@ answer_first_fraction(chain)                  # where the answer first lands, in
 
 ## Reproduce the one-bit experiment
 
-Everything below runs from the repository root. Nothing is bundled; step 1 regenerates the chains.
+Everything below runs from the repository root. Step 1 regenerates the chains. The chains the paper's two students trained on are also in this repository, so you can start at step 3 after unpacking them:
+
+```bash
+mkdir -p data/g1
+zcat artifacts/one_bit/qwen3_8b_blind.jsonl.gz  > data/g1/nohint_matched.jsonl
+zcat artifacts/one_bit/qwen3_8b_leaked.jsonl.gz > data/g1/hint_matched.jsonl
+```
 
 ### Problems
 
@@ -221,6 +227,55 @@ Controls and mechanism:
 
 Where a pipeline cannot avoid showing the gold answer, a derive-first instruction recovers about two-thirds of the penalty while keeping every example. Generating answer-blind avoids it outright.
 
+## Released data and records
+
+```
+artifacts/one_bit/qwen3_8b_blind.jsonl.gz       the 935 answer-blind chains the blind student trains on
+artifacts/one_bit/qwen3_8b_leaked.jsonl.gz      the 935 answer-leaked chains, on the same problems
+artifacts/one_bit/generation_metadata.jsonl.gz  per problem: gold answer, both samples of each arm, the kept one
+artifacts/wild/arm_uids.json                    OpenR1-Math-220k uuids of the three wild arms
+results/manifest.csv                            each accuracy in the paper, mapped to the record behind it
+results/records/                                the evaluation records, one per benchmark, arm and seed
+results/signatures.csv                          AFR of both arms and dAFR for the eight models of the fit
+```
+
+The chains are the training files themselves, byte for byte. Each arm samples two chains per problem and keeps its first correct one, and the 935 problems are those both arms solved; `generation_metadata.jsonl.gz` records the length, boxed answer and verdict of every sample, so both rules can be checked. The problems come from Nemotron-Cascade-SFT-Stage-2 (CC BY 4.0), and the chains are released under CC BY 4.0.
+
+`manifest.csv` has one row per table cell and training seed: where the number appears in the paper, the benchmark, model, condition, seed, the value and the record file. A table entry is the mean over the seeds listed for its cell, and a penalty is the mean of the seed-level differences. Inside a record, `benchmark` names the harness that produced it, so the AIME and Minerva records read `MATH-500` there; the manifest names the benchmark. Code records follow the evaluation tool's field names and report the plus-suite pass rate as `humaneval_plus_pass1` for MBPP+ as well as for HumanEval+.
+
+## Reproduce the controls and the cross-model fit
+
+**Carrier split and excision.** Split the leaked corpus by where each chain first states its answer, pair each half with the blind chains of the same problems, and cut the answer-stating line from every answer-first chain:
+
+```bash
+python scripts/carrier_split.py --out data/carrier
+```
+
+It writes `leaked_early`, `leaked_late`, `blind_PE`, `blind_PL` and `leaked_early_excised` and reproduces the training files exactly: 438 Leaked-Early and 497 Leaked-Late chains, and a median cut of 302 characters, about 1.4% of a chain. Train each arm with the recipe of step 3. The cut is a library call too, and needs no label saying how a chain was produced:
+
+```python
+from answer_leakage import excise_answer_line
+
+new_chain, n_cut = excise_answer_line(chain)   # n_cut == 0 when nothing was cut
+```
+
+**Wild control.** Answer-first chains that were generated without the answer, from OpenR1-Math-220k (Apache 2.0):
+
+```bash
+pip install -e ".[wild]"
+python scripts/wild_control.py all --out data/wild
+```
+
+`index` keeps 64,960 problems whose first verified chain boxes an answer, 27.6% of them answer-first; `arms` rebuilds the three arms listed in `artifacts/wild/arm_uids.json`; `excise` builds the excised answer-first arm.
+
+**Cross-model fit.** Recompute the relation between dAFR and the penalty from the stored records:
+
+```bash
+python scripts/fit_signature.py
+```
+
+It prints the correlation with its exact permutation p-value, leave-one-out range and Fisher-z interval, the partial correlations controlling base and blind-arm accuracy, the leave-one-family-out error, and the recorded held-out predictions next to the penalties observed. Standard library only.
+
 ## Repository layout
 
 ```
@@ -229,15 +284,19 @@ answer_leakage/matching.py      keep-correct filter: boxed extraction and answer
 answer_leakage/signature.py     AFR and dAFR
 answer_leakage/corpus.py        corpus IO, arm pairing, scoring a file
 answer_leakage/generation.py    vLLM sampling and screen_teacher
+answer_leakage/excision.py      line excision of the first answer statement
 scripts/generate_chains.py  sample one or both arms
 scripts/build_matched.py    pair the arms, print dAFR
 scripts/screen.py           screen a candidate teacher end to end
 scripts/train_sft.py        full-parameter SFT, the one recipe every arm uses
 scripts/evaluate_math500.py MATH-500 evaluation harness
+scripts/carrier_split.py    Leaked-Early, Leaked-Late, their blind twins and the excised arm
+scripts/wild_control.py     the OpenR1 answer-first control and its excised arm
+scripts/fit_signature.py    the cross-model fit of dAFR against the penalty
 configs/ds_zero3.json       DeepSpeed ZeRO-3 config
+artifacts/                  the matched Qwen3-8B chains and the wild arm identifiers
+results/                    evaluation records, their manifest and the eight signatures
 ```
-
-This covers the main experiment. The controls, the code-domain arm and the cross-model fit reported in the paper are built from the same pieces and are not shipped as separate scripts.
 
 ## Notes
 

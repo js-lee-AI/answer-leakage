@@ -1,0 +1,26 @@
+{
+ "experiment": "dsqwen_leaked_s123",
+ "base_model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+ "enable_thinking": true,
+ "benchmark": "MATH-500",
+ "accuracy": 80.2,
+ "correct": 401,
+ "total": 500,
+ "avg_thinking_len": 9817.908,
+ "subject_accuracy": {
+  "Precalculus": 80.35714285714286,
+  "Intermediate Algebra": 64.94845360824742,
+  "Algebra": 91.12903225806451,
+  "Number Theory": 90.32258064516128,
+  "Prealgebra": 76.82926829268293,
+  "Geometry": 73.17073170731707,
+  "Counting & Probability": 81.57894736842105
+ },
+ "level_accuracy": {
+  "2": 87.77777777777777,
+  "5": 64.92537313432835,
+  "3": 90.47619047619048,
+  "4": 78.125,
+  "1": 93.02325581395348
+ }
+}

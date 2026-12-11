@@ -1,0 +1,26 @@
+{
+ "experiment": "phi_base",
+ "base_model": "microsoft/Phi-4-reasoning",
+ "enable_thinking": true,
+ "benchmark": "MATH-500",
+ "accuracy": 0.2,
+ "correct": 1,
+ "total": 500,
+ "avg_thinking_len": 4008.182,
+ "subject_accuracy": {
+  "Precalculus": 0.0,
+  "Intermediate Algebra": 0.0,
+  "Algebra": 0.0,
+  "Number Theory": 1.6129032258064515,
+  "Prealgebra": 0.0,
+  "Geometry": 0.0,
+  "Counting & Probability": 0.0
+ },
+ "level_accuracy": {
+  "2": 1.1111111111111112,
+  "5": 0.0,
+  "3": 0.0,
+  "4": 0.0,
+  "1": 0.0
+ }
+}

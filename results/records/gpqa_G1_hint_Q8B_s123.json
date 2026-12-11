@@ -1,0 +1,15 @@
+{
+ "experiment": "G1_hint_Q8B_s123",
+ "base_model": "Qwen/Qwen3-8B",
+ "enable_thinking": true,
+ "benchmark": "GPQA-Diamond",
+ "accuracy": 38.88888888888889,
+ "correct": 77,
+ "total": 198,
+ "avg_thinking_len": 1886.590909090909,
+ "domain_accuracy": {
+  "Biology": 42.10526315789473,
+  "Chemistry": 32.25806451612903,
+  "Physics": 45.348837209302324
+ }
+}

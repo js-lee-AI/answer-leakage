@@ -1,0 +1,26 @@
+{
+ "experiment": "q17x_leaked8B",
+ "base_model": "Qwen/Qwen3-8B",
+ "enable_thinking": true,
+ "benchmark": "MATH-500",
+ "accuracy": 67.2,
+ "correct": 336,
+ "total": 500,
+ "avg_thinking_len": 16257.17,
+ "subject_accuracy": {
+  "Precalculus": 62.5,
+  "Intermediate Algebra": 53.608247422680414,
+  "Algebra": 81.45161290322581,
+  "Number Theory": 64.51612903225806,
+  "Prealgebra": 74.39024390243902,
+  "Geometry": 58.536585365853654,
+  "Counting & Probability": 60.526315789473685
+ },
+ "level_accuracy": {
+  "2": 82.22222222222221,
+  "5": 45.52238805970149,
+  "3": 76.19047619047619,
+  "4": 65.625,
+  "1": 86.04651162790698
+ }
+}

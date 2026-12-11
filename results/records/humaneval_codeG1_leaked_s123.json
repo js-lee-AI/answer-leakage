@@ -1,0 +1,9 @@
+{
+ "experiment": "codeG1_leaked_s123",
+ "benchmark": "humaneval_plus",
+ "enable_thinking": true,
+ "humaneval_pass1": 65.2,
+ "humaneval_plus_pass1": 59.099999999999994,
+ "total_problems": 164,
+ "avg_thinking_len": 5172.5
+}

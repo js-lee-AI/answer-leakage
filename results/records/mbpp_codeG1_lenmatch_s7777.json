@@ -1,0 +1,9 @@
+{
+ "experiment": "codeG1_lenmatch_s7777",
+ "benchmark": "mbpp_plus",
+ "enable_thinking": true,
+ "humaneval_pass1": 81.0,
+ "humaneval_plus_pass1": 70.39999999999999,
+ "total_problems": 378,
+ "avg_thinking_len": 5570.893617021276
+}

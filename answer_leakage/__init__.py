@@ -19,6 +19,7 @@ only when called.
 """
 from .corpus import (chains_of, load_arm, match_arms, read_jsonl, score_corpus,
                      write_jsonl)
+from .excision import excise_answer_line, excise_corpus
 from .generation import (ChainSet, Problem, ScreenReport, generate_chains,
                          load_engine, load_problems, sample_chains, screen_teacher)
 from .matching import answers_match, extract_boxed_answer
@@ -32,7 +33,7 @@ __all__ = [
     "AFR_THRESHOLD", "AFRResult", "CONDITIONS", "ChainSet", "Problem",
     "ScreenReport", "TEMPLATES", "answer_first_fraction", "answer_first_rate",
     "answers_match", "build_prompt", "chains_of", "delta_afr",
-    "extract_boxed_answer", "generate_chains", "is_answer_first", "load_arm",
+    "excise_answer_line", "excise_corpus", "extract_boxed_answer", "generate_chains", "is_answer_first", "load_arm",
     "load_engine", "load_problems", "match_arms", "read_jsonl", "sample_chains",
     "score_corpus", "screen_teacher", "think_block", "write_jsonl",
 ]

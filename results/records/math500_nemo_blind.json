@@ -1,0 +1,26 @@
+{
+ "experiment": "nemo_blind",
+ "base_model": "nvidia/Llama-3.1-Nemotron-Nano-8B-v1",
+ "enable_thinking": true,
+ "benchmark": "MATH-500",
+ "accuracy": 92.2,
+ "correct": 461,
+ "total": 500,
+ "avg_thinking_len": 9096.852,
+ "subject_accuracy": {
+  "Precalculus": 89.28571428571429,
+  "Intermediate Algebra": 88.65979381443299,
+  "Algebra": 97.58064516129032,
+  "Number Theory": 98.38709677419355,
+  "Prealgebra": 90.2439024390244,
+  "Geometry": 85.36585365853658,
+  "Counting & Probability": 89.47368421052632
+ },
+ "level_accuracy": {
+  "2": 94.44444444444444,
+  "5": 87.31343283582089,
+  "3": 95.23809523809523,
+  "4": 92.96875,
+  "1": 93.02325581395348
+ }
+}

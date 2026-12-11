@@ -1,0 +1,26 @@
+{
+ "experiment": "dsqwen_blind_s7777",
+ "base_model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+ "enable_thinking": true,
+ "benchmark": "MATH-500",
+ "accuracy": 88.4,
+ "correct": 442,
+ "total": 500,
+ "avg_thinking_len": 9779.974,
+ "subject_accuracy": {
+  "Precalculus": 87.5,
+  "Intermediate Algebra": 77.31958762886599,
+  "Algebra": 97.58064516129032,
+  "Number Theory": 98.38709677419355,
+  "Prealgebra": 85.36585365853658,
+  "Geometry": 80.48780487804879,
+  "Counting & Probability": 86.8421052631579
+ },
+ "level_accuracy": {
+  "2": 94.44444444444444,
+  "5": 76.11940298507463,
+  "3": 94.28571428571428,
+  "4": 89.84375,
+  "1": 95.34883720930233
+ }
+}

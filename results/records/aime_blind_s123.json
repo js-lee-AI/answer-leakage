@@ -1,0 +1,16 @@
+{
+ "experiment": "aime_blind_s123",
+ "base_model": "Qwen/Qwen3-8B",
+ "enable_thinking": true,
+ "benchmark": "MATH-500",
+ "accuracy": 75.0,
+ "correct": 45,
+ "total": 60,
+ "avg_thinking_len": 32503.616666666665,
+ "subject_accuracy": {
+  "": 75.0
+ },
+ "level_accuracy": {
+  "": 75.0
+ }
+}
