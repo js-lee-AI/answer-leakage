@@ -55,8 +55,8 @@ def load(results):
     for r in csv.DictReader(open(results / "manifest.csv")):
         if r["location"] != "Table 3":
             continue
-        rec = json.load(open(results / r["record"]))
-        acc[r["model"]][r["condition"]][r["seed"] or "-"] = float(rec["accuracy"])
+        value = json.load(open(results / r["record"]))["accuracy"] if r["record"] else r["value"]
+        acc[r["model"]][r["condition"]][r["seed"] or "-"] = float(value)
     models = list(sig)
     dafr = [round(float(sig[m]["delta_afr"]), 1) for m in models]
     base = [acc[m]["base"]["-"] for m in models]
@@ -90,7 +90,7 @@ def main():
     print(f"corr(base accuracy, penalty) = {pearson(base, y):.2f}")
     pb = partial(x, y, base)
     p_pb = sum(partial(list(q), y, base) >= pb - 1e-12 for q in perms) / len(perms)
-    print(f"partial r | base accuracy = {pb:.2f}  (permutation p = {p_pb:.4f})")
+    print(f"partial r | base accuracy = {pb:.2f}  (exact permutation p = {p_pb:.4f})")
     print(f"partial r | blind-arm accuracy = {partial(x, y, blind):.2f}")
 
     fam = [sig[m]["family"] for m in models]

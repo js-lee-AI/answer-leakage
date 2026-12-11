@@ -106,7 +106,7 @@ Table 3,Qwen3-1.7B,Leaked,MATH-500,Qwen3-1.7B,leaked,42,accuracy,59.8,records/ma
 Table 3,DS-Qwen-14B,Base,MATH-500,DS-Qwen-14B,base,,accuracy,88.2,records/math500_base_DS14.json
 Table 3,DS-Qwen-14B,Blind,MATH-500,DS-Qwen-14B,blind,42,accuracy,92.2,records/math500_dsqwen14_blind.json
 Table 3,DS-Qwen-14B,Leaked,MATH-500,DS-Qwen-14B,leaked,42,accuracy,83.4,records/math500_dsqwen14_leaked.json
-Table 3,Nemotron-8B,Base,MATH-500,Nemotron-8B,base,,accuracy,94.0,records/math500_nemo_base.json
+Table 3,Nemotron-8B,Base,MATH-500,Nemotron-8B,base,,accuracy,95.4,
 Table 3,Nemotron-8B,Blind,MATH-500,Nemotron-8B,blind,42,accuracy,92.2,records/math500_nemo_blind.json
 Table 3,Nemotron-8B,Leaked,MATH-500,Nemotron-8B,leaked,42,accuracy,74.6,records/math500_nemo_leaked.json
 Table 5(A),MBPP+,Blind,MBPP+,Qwen3-8B,blind (code),42,plus pass@1,75.4,records/mbpp_codeG1_blind.json
